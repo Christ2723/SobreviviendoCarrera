@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7963867652800855448
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8511549936506557814}
+  - component: {fileID: 8143285041767626460}
+  m_Layer: 0
+  m_Name: Sonido
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8511549936506557814
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7963867652800855448}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8143285041767626460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7963867652800855448}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca53f0485c14faa4e84c30f8c8bec902, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Sonido
+  mMenu: {fileID: 8300000, guid: 4bbdadc6e5db5b54cb01274636518e92, type: 3}
+  mMejoras: {fileID: 8300000, guid: 658c00f6c0545a541b068f2ba107cc62, type: 3}
+  mJefe: {fileID: 8300000, guid: 9cf991bfc950cbc4da4c3612271d7753, type: 3}
+  mFinal: {fileID: 8300000, guid: 08e4774793b0fc24eb2270039c00261a, type: 3}
+  mGraduacion: {fileID: 8300000, guid: 265e8c53ed833074ab14add7f105b1a4, type: 3}
+  mDerrota: {fileID: 8300000, guid: e95695c74615c26418936e363150d26d, type: 3}
+  mZonas:
+  - {fileID: 8300000, guid: 38eceb8c5c5c8b2439d97e9b92e4b3a4, type: 3}
+  - {fileID: 8300000, guid: e80a9599adb66d048bef24b1adf6afaa, type: 3}
+  - {fileID: 8300000, guid: 83c63cba83ba113499e2b653bbdc4db6, type: 3}
+  - {fileID: 8300000, guid: 01f74f72384a568438618a5ecba3a346, type: 3}
+  - {fileID: 8300000, guid: 87d50e4d3c02abd4e958364924a859de, type: 3}
+  sDisparo: {fileID: 8300000, guid: a1e89658b7aa8764cb989dd7a0532f36, type: 3}
+  sGolpe: {fileID: 8300000, guid: a7eb9e7252ec65a41b842bedf2c5de72, type: 3}
+  sMuerteEnemigo: {fileID: 8300000, guid: bd5ce36183f507f42b3f4b91aed60be8, type: 3}
+  sDanoJugador: {fileID: 8300000, guid: c807b42ffd4500240b5a067c51049731, type: 3}
+  sEsquiva: {fileID: 8300000, guid: e3fe041e8f48eec4aaff310200b35dff, type: 3}
+  sMoneda: {fileID: 8300000, guid: 6f0fc8d90fef67c4383ddefc30fd8cb8, type: 3}
+  sCurar: {fileID: 8300000, guid: 278df322a1db87e459c66a09f2349d34, type: 3}
+  sPuertaCierra: {fileID: 8300000, guid: 33fc8d7108f6a72428bc58ee195b194a, type: 3}
+  sPuertaAbre: {fileID: 8300000, guid: 84906a7fc40e22a4690b9803e8879346, type: 3}
+  sAviso: {fileID: 8300000, guid: 9aa25bc1bcc87b54cbc9c5bbe6255387, type: 3}
+  sExplosion: {fileID: 8300000, guid: 151aaa161b50b2741a32a7b6fa9f4496, type: 3}
+  sDisparoEnemigo: {fileID: 8300000, guid: 7de45fcb4f33ea9448121701939d3010, type: 3}
+  sJefeAparece: {fileID: 8300000, guid: f8446ee91fb79e340aaa8284fd5f9ed0, type: 3}
+  sJefeDerrotado: {fileID: 8300000, guid: a50fa5a17633a7c4488ab7dc40be23ef, type: 3}
+  sEscudo: {fileID: 8300000, guid: 64bd6248cd50dfb4c9e3fd8f2d6e3c3f, type: 3}
+  sOnda: {fileID: 8300000, guid: 40f166e2540ac114d834e8beb3e82662, type: 3}
+  sLibro: {fileID: 8300000, guid: 847ae4a3b2626a94bb8b760807f85ad0, type: 3}
+  sPaquete: {fileID: 8300000, guid: 99db415f415925447bb700c645b9d812, type: 3}
+  sLlaves: {fileID: 8300000, guid: bc109d0a6bcb08f45bbe804f1c02abb9, type: 3}
+  sTarea: {fileID: 8300000, guid: e75f6f0d22c99ed4bbc6ed0425001069, type: 3}
+  sBoton: {fileID: 8300000, guid: 02cd667ad0cc6ab4096316eecf6483aa, type: 3}
+  sCompra: {fileID: 8300000, guid: 224ed4d51e1d8154a8c66b591e9cadb6, type: 3}
+  sError: {fileID: 8300000, guid: 6c391a37890ea9549859752e84547736, type: 3}
+  sNivel: {fileID: 8300000, guid: 19d047cdc0cf3c544a4006bb88d700ff, type: 3}
+  sCampana: {fileID: 8300000, guid: 629a840a3cb03b84f843e3a06a0f218c, type: 3}
+  sAplausos: {fileID: 8300000, guid: b2c49533d11aa934f8d40d7c5d7803c0, type: 3}
+  volumenMusica: 0.55
+  volumenEfectos: 0.8

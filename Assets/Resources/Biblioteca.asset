@@ -1,0 +1,402 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7bd2e449ffd98a4ba0a1ae04f54b56f, type: 3}
+  m_Name: Biblioteca
+  m_EditorClassIdentifier: Assembly-CSharp::Biblioteca
+  personajes:
+  - nombre: Stanley
+    quietoFrente:
+    - {fileID: 21300000, guid: f91c862eb6ce0de48ae134f37d36a16f, type: 3}
+    - {fileID: 21300000, guid: 501e5bc0cb5eac044b630269d6c04dc9, type: 3}
+    quietoEspalda:
+    - {fileID: 21300000, guid: 4748e5f477802b948b64007b26443a8f, type: 3}
+    - {fileID: 21300000, guid: c836a0c7d9950b64d9597d50cb1c5c29, type: 3}
+    caminarFrente:
+    - {fileID: 21300000, guid: c26294b8a2331df4888aa2ae0523447b, type: 3}
+    - {fileID: 21300000, guid: 0621332cc82f9b249aea1570bd254e7e, type: 3}
+    - {fileID: 21300000, guid: ad847d509e8e3784e8fce65251407a35, type: 3}
+    - {fileID: 21300000, guid: eee364928fb724448b52b5d98bbd5c92, type: 3}
+    caminarEspalda:
+    - {fileID: 21300000, guid: 83be3b7cdbdca144183066d0927b48ce, type: 3}
+    - {fileID: 21300000, guid: 36d6288b140dbab4784b992f62d73089, type: 3}
+    - {fileID: 21300000, guid: 4d6d965596a8e864681394accaea87a8, type: 3}
+    - {fileID: 21300000, guid: ca79ba5b94b8f3244925305641474343, type: 3}
+    ataqueFrente: {fileID: 21300000, guid: 87aa40ed5212fc848958a7ebf950dd30, type: 3}
+    ataqueEspalda: {fileID: 21300000, guid: 679f35a923477b44dbf4146b2a1e3028, type: 3}
+    esquiva: {fileID: 21300000, guid: 10c4b792fe2724e4691b13f21fe5a471, type: 3}
+    dano: {fileID: 21300000, guid: af1b6ff0f606f2245a32e5f998b67c43, type: 3}
+    derrota: {fileID: 21300000, guid: e8d53d01195833a41b7f3b6bc6b6730b, type: 3}
+    graduado:
+    - {fileID: 21300000, guid: 4db404bcb474b394c9c53c8bac2349bd, type: 3}
+    - {fileID: 21300000, guid: 0db8ae0e77733b844b1d92b9b7bb74f2, type: 3}
+    - {fileID: 21300000, guid: 33d01133c013cab48b57ae13f846551a, type: 3}
+    retrato: {fileID: 21300000, guid: f02d788626e9eb64fb827bce2ccb0a27, type: 3}
+  - nombre: Christopher
+    quietoFrente:
+    - {fileID: 21300000, guid: 4f1e5f2a0841d7640a1098658d7a2dad, type: 3}
+    - {fileID: 21300000, guid: 198e4c620d13a7c4d95aa558485ea7cd, type: 3}
+    quietoEspalda:
+    - {fileID: 21300000, guid: b7bbcc5ac2b15b54c90e8297091af300, type: 3}
+    - {fileID: 21300000, guid: 0b5bf21f048459a4a8ef165bfe728e97, type: 3}
+    caminarFrente:
+    - {fileID: 21300000, guid: f06ffb34fe17e0c4c8dc3e962502826c, type: 3}
+    - {fileID: 21300000, guid: 441f9cb87288b064595468bc08b77849, type: 3}
+    - {fileID: 21300000, guid: 929c7daf895f01d44a80596fd95b31f7, type: 3}
+    - {fileID: 21300000, guid: 2a366282509c64745afde34c5a5d2375, type: 3}
+    caminarEspalda:
+    - {fileID: 21300000, guid: 2cd7a1ef69cd68c42ab31fc24d3a998a, type: 3}
+    - {fileID: 21300000, guid: f784a2bda8974254182a050c54a4d720, type: 3}
+    - {fileID: 21300000, guid: fa189d1e6df11f647b687a9b7ae9ec80, type: 3}
+    - {fileID: 21300000, guid: 9bb072160fcaf3c4599726516aa0d52f, type: 3}
+    ataqueFrente: {fileID: 21300000, guid: 46e08d923fd12ff468399a615f8346d9, type: 3}
+    ataqueEspalda: {fileID: 21300000, guid: 83d32f9bf9dcd544da373369181787a1, type: 3}
+    esquiva: {fileID: 21300000, guid: b4981c1cd9cbaea478772cb1467c0c29, type: 3}
+    dano: {fileID: 21300000, guid: ff1bd5604d91c024fb799a9a6c813cb3, type: 3}
+    derrota: {fileID: 21300000, guid: 7201ba3ccb241664d9dbe22f02c33d69, type: 3}
+    graduado:
+    - {fileID: 21300000, guid: 1851dbd58471f20428b83fc839f4bb8f, type: 3}
+    - {fileID: 21300000, guid: 158e1a4b892ebc84499bf269c7e8566e, type: 3}
+    - {fileID: 21300000, guid: f74f0008e07698146b8623e25b1a9533, type: 3}
+    retrato: {fileID: 21300000, guid: 6902fd8ba85cab14a9229970d5c93808, type: 3}
+  - nombre: Raidimil
+    quietoFrente:
+    - {fileID: 21300000, guid: bc5d8e40faf4d5c40aa7d0f5bedd1aa2, type: 3}
+    - {fileID: 21300000, guid: fb41abf009ed0bf47a8faf94c86376eb, type: 3}
+    quietoEspalda:
+    - {fileID: 21300000, guid: cfaf711809e7fda40bfaddad9205d7d6, type: 3}
+    - {fileID: 21300000, guid: 5e0fc0726d324074881b5f6dcb4b3143, type: 3}
+    caminarFrente:
+    - {fileID: 21300000, guid: c4be276db6b25b54fadac5b1082b3922, type: 3}
+    - {fileID: 21300000, guid: 99c4bb045cfef2d418ce839738833f85, type: 3}
+    - {fileID: 21300000, guid: 3f11f714a8ab08849b4f459b4c05202d, type: 3}
+    - {fileID: 21300000, guid: 5488b2a21c6c5164f8e95527823585d1, type: 3}
+    caminarEspalda:
+    - {fileID: 21300000, guid: ff54cdbb7a296454784c54b1ecc68173, type: 3}
+    - {fileID: 21300000, guid: 460933aeb4c729540ae4f10746fe2150, type: 3}
+    - {fileID: 21300000, guid: cad22fe7dac9ce44db479427fde9ee95, type: 3}
+    - {fileID: 21300000, guid: e3449083ebd42d04392290248f7e39e4, type: 3}
+    ataqueFrente: {fileID: 21300000, guid: 56f5e961fbf705742a7af7df38753b89, type: 3}
+    ataqueEspalda: {fileID: 21300000, guid: 087cdf2d9d623da4e8cc4a7ca27c84bd, type: 3}
+    esquiva: {fileID: 21300000, guid: 52069367b321bdc4b8bf6e684b67157b, type: 3}
+    dano: {fileID: 21300000, guid: 18d3185c99a3eb14dbb1d20f793c6bd3, type: 3}
+    derrota: {fileID: 21300000, guid: 091d1a841877bda499c7a4275480e25b, type: 3}
+    graduado:
+    - {fileID: 21300000, guid: 3fb0a6058fe15a046bd6d7091b8747ef, type: 3}
+    - {fileID: 21300000, guid: f531d0bc1726b98488f0210ae44fa67f, type: 3}
+    - {fileID: 21300000, guid: 7f8515da9368d6d41b3e1dc089e0057b, type: 3}
+    retrato: {fileID: 21300000, guid: 93ea323b37605f741a6ee7cb3f26ff5d, type: 3}
+  jefes:
+  - nombre: Fausto
+    reposo:
+    - {fileID: 21300000, guid: 8fd9e59f89eda4b45866f16b675efca2, type: 3}
+    - {fileID: 21300000, guid: e089c318b7b6d1944bb490e73773d720, type: 3}
+    - {fileID: 21300000, guid: 348c493d99cd9304697417efb478f72d, type: 3}
+    - {fileID: 21300000, guid: f71c375a325946b40b8c1a71c59aac7c, type: 3}
+    caminata:
+    - {fileID: 21300000, guid: 09b731ee3b4f4ac49836b428bb303a23, type: 3}
+    - {fileID: 21300000, guid: 45155ceab598e9842ac502730d6bbf69, type: 3}
+    - {fileID: 21300000, guid: 4598a6c3c03825b4f89d5aa483e4f71f, type: 3}
+    - {fileID: 21300000, guid: b91e1152eaf7d3042b33636dd5f57fd0, type: 3}
+    ataque1:
+    - {fileID: 21300000, guid: 8a4e6db48d15e894a9377d82d33f4f2d, type: 3}
+    - {fileID: 21300000, guid: 2d208e053e3ab364ab2232e0eb1e6730, type: 3}
+    - {fileID: 21300000, guid: 6b0643fd58a3dd849add8098eddaa0fd, type: 3}
+    - {fileID: 21300000, guid: 52378ea36ade84c43aa3d071c503b228, type: 3}
+    ataque2:
+    - {fileID: 21300000, guid: bb2c9456cd5713443b5664341b856714, type: 3}
+    - {fileID: 21300000, guid: 03e35396ca220f34aaec5ea5be301c8b, type: 3}
+    - {fileID: 21300000, guid: 40c961e302124d64ba237dcd4dc8a553, type: 3}
+    - {fileID: 21300000, guid: d2b24c3b4e477e5469a63eb3ed58b8be, type: 3}
+    especial:
+    - {fileID: 21300000, guid: 8b0a695cd224f36438907c933fd11696, type: 3}
+    - {fileID: 21300000, guid: 144ae1f141407344e84f3f98b9ade551, type: 3}
+    - {fileID: 21300000, guid: b2af598736a09f644af9c6c9082d7e58, type: 3}
+    - {fileID: 21300000, guid: 0529033c12ebead48971bf66058be9a8, type: 3}
+    - {fileID: 21300000, guid: 7bc314bbe42526a44a53c48cf09684bc, type: 3}
+    - {fileID: 21300000, guid: cc4d3c58ae86d294db002c1dcfe8507c, type: 3}
+    dano:
+    - {fileID: 21300000, guid: 0d05f076ef2c0b844a08cdbe67c445db, type: 3}
+    - {fileID: 21300000, guid: be0dab8e3acff3242b9073f6fec80444, type: 3}
+    derrota:
+    - {fileID: 21300000, guid: dafd031c85735bd4ba94ba7196df4737, type: 3}
+    - {fileID: 21300000, guid: 12767396ee88fb849b3b27b7816431b8, type: 3}
+    - {fileID: 21300000, guid: 64f2f2d9b53e0ba4c93633f0cdd41521, type: 3}
+    celebra:
+    - {fileID: 21300000, guid: 6bb98d28f88a3d94a9d12b51001c78f8, type: 3}
+    - {fileID: 21300000, guid: 9a63195b66389b0499fc6d3c005d7778, type: 3}
+    sentado: {fileID: 21300000, guid: bd5b365597df28b4ab87b90c1a344f60, type: 3}
+    retrato: {fileID: 21300000, guid: 7e626655c4caef848bd5b2a28db7a4b9, type: 3}
+  - nombre: "Iv\xE1n"
+    reposo:
+    - {fileID: 21300000, guid: 15cadcd062b00554083de65950dc1e3f, type: 3}
+    - {fileID: 21300000, guid: cee922dd759062a4da4258175e22820b, type: 3}
+    - {fileID: 21300000, guid: ddf8bded2e5c336478344f9974162341, type: 3}
+    - {fileID: 21300000, guid: a4f55ae986f839041ad810a0d62cc03f, type: 3}
+    caminata:
+    - {fileID: 21300000, guid: 9ca37be0eff5b41469e9143ccea4b7bb, type: 3}
+    - {fileID: 21300000, guid: b755218faa2a35e42931664cab2351c4, type: 3}
+    - {fileID: 21300000, guid: ba49a117a59429141a04f030e5ed18b2, type: 3}
+    - {fileID: 21300000, guid: 0a2f9bc345c8deb4fb682265f51c98f0, type: 3}
+    ataque1:
+    - {fileID: 21300000, guid: 07f8a0ebeee7de7439e56addc0d9db48, type: 3}
+    - {fileID: 21300000, guid: 759b9fedc12ab1147b859753023d24f1, type: 3}
+    - {fileID: 21300000, guid: 4495757d77894264a8499ce1273cb6cc, type: 3}
+    - {fileID: 21300000, guid: 41d44af370192594aafe3b58823b12cd, type: 3}
+    ataque2:
+    - {fileID: 21300000, guid: a210f7d4769eae844b24534809bfa7b5, type: 3}
+    - {fileID: 21300000, guid: 97874c14816770e428cc86252122c84a, type: 3}
+    - {fileID: 21300000, guid: 8da3462894387d744877b232e6523388, type: 3}
+    - {fileID: 21300000, guid: 70683873952d3e840a9c60735c1d7e9f, type: 3}
+    especial:
+    - {fileID: 21300000, guid: 361686bc1175894489877200e464628f, type: 3}
+    - {fileID: 21300000, guid: 589f6ed8cff2d384d9ff481e57095c4f, type: 3}
+    - {fileID: 21300000, guid: 51b583a29a9fd5e42a84857a943e52a9, type: 3}
+    - {fileID: 21300000, guid: feb2d8ad605c40d47ab2d5f326f95815, type: 3}
+    - {fileID: 21300000, guid: ccdc5a92a3e2ff643b564897d639b65d, type: 3}
+    - {fileID: 21300000, guid: eb338d39e89eecf4e9b2cbaf75f30369, type: 3}
+    dano:
+    - {fileID: 21300000, guid: fee3897a8e6391b46be92db8a13ed91e, type: 3}
+    - {fileID: 21300000, guid: fdb9131959e437440ac84a0135d0154b, type: 3}
+    derrota:
+    - {fileID: 21300000, guid: 1f4f3f1e4251c3c4e98b68dbf6028553, type: 3}
+    - {fileID: 21300000, guid: 2b780f0bb8a6cca48a2dfe5263ff5b77, type: 3}
+    - {fileID: 21300000, guid: 3c77c57068639164786cd98910008742, type: 3}
+    celebra:
+    - {fileID: 21300000, guid: aa1adba1f6a04c549ba8c21932bb0119, type: 3}
+    - {fileID: 21300000, guid: 03f94d1f597394343b4c0d87bb8e7398, type: 3}
+    sentado: {fileID: 21300000, guid: 3298df2cabd34ab4493974e5c82d4254, type: 3}
+    retrato: {fileID: 21300000, guid: f115ce7e79f3e0a448afc81579a6df4c, type: 3}
+  - nombre: Gioberty
+    reposo:
+    - {fileID: 21300000, guid: 61267791aba45c04b81046f5799fd666, type: 3}
+    - {fileID: 21300000, guid: bfba04f7ccf372c469fc128788a3f131, type: 3}
+    - {fileID: 21300000, guid: 9618b31797f9e804b912f6c24d1b50ea, type: 3}
+    - {fileID: 21300000, guid: 2855909ba3722824885ba5b892f064ab, type: 3}
+    caminata:
+    - {fileID: 21300000, guid: 04667881cc601ef44b8de8d807b8a298, type: 3}
+    - {fileID: 21300000, guid: 3b860cb96ebf74e46adc5796e0f96b76, type: 3}
+    - {fileID: 21300000, guid: 7290050800dfbe04591e45434babe042, type: 3}
+    - {fileID: 21300000, guid: 2ece5a02f45af56409d5de52a90f98ad, type: 3}
+    ataque1:
+    - {fileID: 21300000, guid: 9417018e7f4962d4bb18b25ecb8938ec, type: 3}
+    - {fileID: 21300000, guid: b8b330ed3b9a88044afcc11b2f5e5334, type: 3}
+    - {fileID: 21300000, guid: fca61d226c06a8b4c9c4f0fb6e2c31a0, type: 3}
+    - {fileID: 21300000, guid: 560268550e830e34f8a4b553cb0801e1, type: 3}
+    ataque2:
+    - {fileID: 21300000, guid: 20b0bcce0dccf1941a93279f528c213a, type: 3}
+    - {fileID: 21300000, guid: 34a403ba3d19a244ab6a3ba0f545f61a, type: 3}
+    - {fileID: 21300000, guid: fee42e4df9cf2ff4a8bc54a21365dd67, type: 3}
+    - {fileID: 21300000, guid: 099882beff4a5d340a00216236daa520, type: 3}
+    especial:
+    - {fileID: 21300000, guid: 188eb55015d27de4b8bb92f160db1ff3, type: 3}
+    - {fileID: 21300000, guid: 9b2db384963288f4d9cf7fa594a2ce39, type: 3}
+    - {fileID: 21300000, guid: 104ee831b57b51848aec348cd8190b5d, type: 3}
+    - {fileID: 21300000, guid: 35ffa1dc95f82ec4dbd2d1e45c20bda7, type: 3}
+    - {fileID: 21300000, guid: 27c53e8d911ef08479ab5c78e258d2ca, type: 3}
+    - {fileID: 21300000, guid: 2cad6d68a347b624d936e8cf382a988b, type: 3}
+    dano:
+    - {fileID: 21300000, guid: e641d7a854aaa8f408a7724c84691dca, type: 3}
+    - {fileID: 21300000, guid: 96e5d8a3a56abda4c82a1b8efaeb2527, type: 3}
+    derrota:
+    - {fileID: 21300000, guid: 7af471a2f7cc60c49af8354ecd93b0c7, type: 3}
+    - {fileID: 21300000, guid: 366d648964896ac46b9baa571e923e99, type: 3}
+    - {fileID: 21300000, guid: 600209ae8677b4f4ea057b9c99d8c726, type: 3}
+    celebra:
+    - {fileID: 21300000, guid: abcc39066d7b2a94885f43214e641993, type: 3}
+    - {fileID: 21300000, guid: aeaf144224660ac4cbce1bd589205e85, type: 3}
+    sentado: {fileID: 21300000, guid: cd75a98ce54081447a98b4355043d190, type: 3}
+    retrato: {fileID: 21300000, guid: 0cb8b30ab7cf9b4448685f1046619404, type: 3}
+  - nombre: Santana
+    reposo:
+    - {fileID: 21300000, guid: 114494ad9e721b0438d9d510417ee42b, type: 3}
+    - {fileID: 21300000, guid: 8268aebf59508e740bd818ad50e41583, type: 3}
+    - {fileID: 21300000, guid: 7ce610e8399dd364083edeff9113145e, type: 3}
+    - {fileID: 21300000, guid: 7ed766f3ad40ed34d829d25cfb5a570e, type: 3}
+    caminata:
+    - {fileID: 21300000, guid: eee6111a7140b6345a309d2cb5b4c6dd, type: 3}
+    - {fileID: 21300000, guid: 15833465aa428f3408943555713553b3, type: 3}
+    - {fileID: 21300000, guid: a97d1a3d517d96a4f8b1cd5429fed6f9, type: 3}
+    - {fileID: 21300000, guid: 8b5c7dc3352dd704ebc1877e7839c84a, type: 3}
+    ataque1:
+    - {fileID: 21300000, guid: 0ae050bafd9bb2d40912c50663b95744, type: 3}
+    - {fileID: 21300000, guid: cf61355ce41f47a4c86e54bf2b2caff2, type: 3}
+    - {fileID: 21300000, guid: 03b594c23d13cd545a7d96e7aac4cd87, type: 3}
+    - {fileID: 21300000, guid: 741be3ea148abac43a910c2ba04f4369, type: 3}
+    ataque2:
+    - {fileID: 21300000, guid: f82d0e537ea87a24cb5700d4357f1a48, type: 3}
+    - {fileID: 21300000, guid: 6f690fc65dd882d4d85cc033e0edbde6, type: 3}
+    - {fileID: 21300000, guid: d48b7e1deb4b8ea448b42538501cba47, type: 3}
+    - {fileID: 21300000, guid: e7f73832835cdf248988fb6352d019b0, type: 3}
+    especial:
+    - {fileID: 21300000, guid: e746cbd0d4d80e74f8bf3fc81ed4733c, type: 3}
+    - {fileID: 21300000, guid: 618a007fa7d702b42af384b31318b301, type: 3}
+    - {fileID: 21300000, guid: aef2c23543052494caa4a044e720c4f8, type: 3}
+    - {fileID: 21300000, guid: 5dded8eccd6a1254d83c023a433c6e0f, type: 3}
+    - {fileID: 21300000, guid: dce74668d22836a40b3081f99bedef6f, type: 3}
+    - {fileID: 21300000, guid: b7be5d366d1ec124f90ef701047d91bb, type: 3}
+    dano:
+    - {fileID: 21300000, guid: 18bf4c2e190569848a3b0e31fc3823a0, type: 3}
+    - {fileID: 21300000, guid: 1f89e332262a5f34eafe3a323287ebb5, type: 3}
+    derrota:
+    - {fileID: 21300000, guid: 52c54288c4570b641a780bad3fa52f63, type: 3}
+    - {fileID: 21300000, guid: 59f4ac2b7ec677d4db73e2142ee11318, type: 3}
+    - {fileID: 21300000, guid: e6e6f0b0ae632f641914bf5b92f20f99, type: 3}
+    celebra:
+    - {fileID: 21300000, guid: d91fb20759907c74ba2e3fb5b95b94ff, type: 3}
+    - {fileID: 21300000, guid: b539105ff36a7d14883da714fd52b11e, type: 3}
+    sentado: {fileID: 21300000, guid: f28fc994db7bf364498ea15bc171c9ac, type: 3}
+    retrato: {fileID: 21300000, guid: 2a564a582b3f40143a1609c3a7e5360f, type: 3}
+  - nombre: Integrador
+    reposo:
+    - {fileID: 21300000, guid: b81108241fac75446a1d2695b3e963e1, type: 3}
+    - {fileID: 21300000, guid: 0f17c9fcdd71bfc4a9f518f83b766e71, type: 3}
+    - {fileID: 21300000, guid: 6499d11422a326b42b5f35690e2f3f3d, type: 3}
+    - {fileID: 21300000, guid: f3de8ecbf4847464389a82704e5154b6, type: 3}
+    caminata:
+    - {fileID: 21300000, guid: 7d7e7c0eb0f4e6f4fb55a4b637545b60, type: 3}
+    - {fileID: 21300000, guid: 27f4bf3d69f97e24a83f355aa13c49e2, type: 3}
+    - {fileID: 21300000, guid: d3d8233ba8ae3254487798d9c27badd0, type: 3}
+    - {fileID: 21300000, guid: 5ed6db84d7b25ef45b40b664433589d2, type: 3}
+    ataque1:
+    - {fileID: 21300000, guid: 48ead2571cd7f8a498e6bc4973aa9f5a, type: 3}
+    - {fileID: 21300000, guid: a556458f35c150c45adc212a37f42606, type: 3}
+    - {fileID: 21300000, guid: ad9ff630eb536e74b86ed21d49eac16e, type: 3}
+    - {fileID: 21300000, guid: 9120acdf056bb174e921ce70453dacf5, type: 3}
+    ataque2:
+    - {fileID: 21300000, guid: 7089a6dc7afcae24b8d186dbd08428e6, type: 3}
+    - {fileID: 21300000, guid: d9cebf62aca27054ca3f0906e7cbd408, type: 3}
+    - {fileID: 21300000, guid: 70c0725ab558b8a43abddcb2c06c4736, type: 3}
+    - {fileID: 21300000, guid: ea17615df3adcbc49b350ca9812b6a84, type: 3}
+    especial:
+    - {fileID: 21300000, guid: 4d8598c710d6f8748bf3e6978ab0720e, type: 3}
+    - {fileID: 21300000, guid: 7a6120a145df14b4b9db76a90b45e2a9, type: 3}
+    - {fileID: 21300000, guid: aff6942c20d2735459ccea793c0b5fee, type: 3}
+    - {fileID: 21300000, guid: d11e297a46b5e134599c232636c85042, type: 3}
+    - {fileID: 21300000, guid: 3c182f24ffcdf564c862a8e8c4b7732c, type: 3}
+    - {fileID: 21300000, guid: 5f4c7c1834d433b48ae08a6162260e8f, type: 3}
+    dano:
+    - {fileID: 21300000, guid: 689b1858e6be62c4a93878aaab904072, type: 3}
+    - {fileID: 21300000, guid: c80176c410bdd6d48a3df9ff8f0a08cd, type: 3}
+    derrota:
+    - {fileID: 21300000, guid: 7850516cf2f8b0c4fadef650fa18a898, type: 3}
+    - {fileID: 21300000, guid: 8af619218f66f2042849c429cf751fae, type: 3}
+    - {fileID: 21300000, guid: d3d35f056686edb4f9a7fa0710bae78e, type: 3}
+    celebra:
+    - {fileID: 21300000, guid: 0340597426ce0e045bf0774b93a5f18d, type: 3}
+    - {fileID: 21300000, guid: 6ce1f6a37fe94ad4d8c009660c8b975f, type: 3}
+    sentado: {fileID: 21300000, guid: 7ec170f9a17942d4092a79b4ae073b1b, type: 3}
+    retrato: {fileID: 21300000, guid: de9143921c67e7c4ba205ef18904ef04, type: 3}
+  enemigos:
+  - mover:
+    - {fileID: 21300000, guid: 19afbd3e8e76027459c529712e299de0, type: 3}
+    - {fileID: 21300000, guid: b131201125f3bff4294be2b459162633, type: 3}
+    aviso: {fileID: 21300000, guid: f03245789215ed94c81a26f9f9ddbdce, type: 3}
+  - mover:
+    - {fileID: 21300000, guid: e2d6cb338ec61ef4b81a28842a5633ad, type: 3}
+    - {fileID: 21300000, guid: ddfe16045312ed04abeb43b76982f118, type: 3}
+    aviso: {fileID: 21300000, guid: 58744f463458ba34c8b9a89fca9082fa, type: 3}
+  - mover:
+    - {fileID: 21300000, guid: 55077ab34dc6c0d42a18268aa4ba7e59, type: 3}
+    - {fileID: 21300000, guid: aa81b72b6a068014da0a3567a8fa1c63, type: 3}
+    aviso: {fileID: 21300000, guid: 401765997aebc7649a7a5723cc347219, type: 3}
+  - mover:
+    - {fileID: 21300000, guid: 67c112716c47cd043b0ac609e9616138, type: 3}
+    - {fileID: 21300000, guid: ccbf633b73a65be4288467d373dbdc44, type: 3}
+    aviso: {fileID: 21300000, guid: e10b3fea3f2ec7941879eced88999ed7, type: 3}
+  - mover:
+    - {fileID: 21300000, guid: 75d0b1aedfd9f1045a038d9fd7deaa8b, type: 3}
+    - {fileID: 21300000, guid: df999739578f8c448bed68be7fa3eef7, type: 3}
+    aviso: {fileID: 21300000, guid: 0ac9174209b8fa940a9302b48bb70ac3, type: 3}
+  atlas: {fileID: 2800000, guid: 3067d78b530ff1d4a90e8711109387a9, type: 3}
+  matMundo: {fileID: 2100000, guid: a12aa0b51c9f6ec4093b1e18bcee90c5, type: 2}
+  matSprite: {fileID: 2100000, guid: 682532148321957408ceedaf061f5f29, type: 2}
+  matTransparente: {fileID: 2100000, guid: ef7578346c9db0b41b916a2e8b98e49e, type: 2}
+  matEncima: {fileID: 2100000, guid: ae06aae21e71f9c41a2242de4c5bf878, type: 2}
+  matSilueta: {fileID: 2100000, guid: 1de05a9373d8f72429c459338f1131cb, type: 2}
+  matLinea: {fileID: 2100000, guid: 1edbe131c7f51754e8baca1833ff72c1, type: 2}
+  arbol: {fileID: 21300000, guid: ee4924d1047a08543abc89f0efd5bc52, type: 3}
+  zafacon: {fileID: 21300000, guid: e5e99357bc155794b87e1ff5b5f46daf, type: 3}
+  carpa: {fileID: 21300000, guid: 68937c9dbe2a6d245adcdaf91fc6ae01, type: 3}
+  mapaCampus: {fileID: 21300000, guid: 84a0906c1f92dd2498b07825fdcb6934, type: 3}
+  bandera: {fileID: 21300000, guid: ed4825ad63b3e39469656a5475cccdcb, type: 3}
+  palmera: {fileID: 21300000, guid: 442739f3597d01b4187b50741345f670, type: 3}
+  arbusto: {fileID: 21300000, guid: b61bca58ef5f79a4294fb79764dd94ac, type: 3}
+  farol: {fileID: 21300000, guid: 918f796524c4dbe4984dde1dc90d0f75, type: 3}
+  monitorMesa: {fileID: 21300000, guid: e76f63ec02eb4464caaab03698f8733d, type: 3}
+  lampara: {fileID: 0}
+  cafe: {fileID: 21300000, guid: c714eb0da7e907942b6cb9cb40762c15, type: 3}
+  letrero: {fileID: 21300000, guid: 15e3a6acec3f9a6439e3bdf4140830e9, type: 3}
+  maquinaCafe: {fileID: 21300000, guid: 2fb66afa940c9b24e9bf646cd9a58e6c, type: 3}
+  router: {fileID: 21300000, guid: 2845176eb64c78644b7740a8fc08dce3, type: 3}
+  podio: {fileID: 0}
+  diploma: {fileID: 0}
+  birrete: {fileID: 0}
+  trofeo: {fileID: 0}
+  decoracionPared:
+  - {fileID: 21300000, guid: db0f0a4a272b58d4db47940e44fd6c6e, type: 3}
+  - {fileID: 21300000, guid: 6ea00453479743d4e9262f52294335a7, type: 3}
+  - {fileID: 21300000, guid: 1a2dd2e1a2f916d4d8f7a994f270f50a, type: 3}
+  - {fileID: 21300000, guid: 7ad7bcc6cad077c4a9167bc2677abd37, type: 3}
+  - {fileID: 21300000, guid: 202698b6c8b8294439753aca20601f5b, type: 3}
+  - {fileID: 21300000, guid: 702beb6cf6e79bd45baf0e6f6b5e7592, type: 3}
+  - {fileID: 21300000, guid: b7a9aba4c5407784d802388933440d28, type: 3}
+  - {fileID: 21300000, guid: affc54f24508b0a4bbff96b5904709ef, type: 3}
+  - {fileID: 21300000, guid: a19c9aeb8cfa21a40b2f4a249730c903, type: 3}
+  - {fileID: 21300000, guid: 087281aa2655459469953e42804396df, type: 3}
+  - {fileID: 21300000, guid: bd5bbbded25d1ee41bbe808caa0238e9, type: 3}
+  - {fileID: 21300000, guid: 90c3084e36aea76478bf6aec1f4d72ae, type: 3}
+  fachadaUtesa: {fileID: 0}
+  blanco: {fileID: 21300000, guid: 727c7032183d4aa46aa8bd42d538f86c, type: 3}
+  circulo: {fileID: 21300000, guid: a72c7a5b378ef2048ab62dbbe30ee9ef, type: 3}
+  anillo: {fileID: 21300000, guid: 71b8e4aecca6d5245b62cf92028a0ed6, type: 3}
+  sombra: {fileID: 21300000, guid: 810895f4ccfeaf744bc3c18f4826e085, type: 3}
+  mira: {fileID: 21300000, guid: ac6fc24ff22b7b54a93b20610ffc9385, type: 3}
+  chispa: {fileID: 21300000, guid: 5bad9d5a47a056f4c97f210a23580855, type: 3}
+  humo: {fileID: 21300000, guid: ad1b64d2ee5b32340a9286ba1e9d1654, type: 3}
+  confeti: {fileID: 21300000, guid: d36a99d500bf49a4e8791ac61d63adae, type: 3}
+  flecha: {fileID: 21300000, guid: 1cc21a0591709cd45bc39e6ad7f93ae7, type: 3}
+  moneda:
+  - {fileID: 21300000, guid: 04a03723fd1cb3a418d0cbce1298ecec, type: 3}
+  - {fileID: 21300000, guid: 4e93ab3f136282240a9068b5daada47a, type: 3}
+  - {fileID: 21300000, guid: e5f4f86084055b64989f924c2eaa56e4, type: 3}
+  - {fileID: 21300000, guid: 4d1997d990fa20041b54abdeff5c5e86, type: 3}
+  proyectilJugador: {fileID: 21300000, guid: 0bfef3245288d824cb3e186f7e3aa6d8, type: 3}
+  balaRoja: {fileID: 21300000, guid: b12d417cb27b09b4f9383a0f70477617, type: 3}
+  hoja: {fileID: 21300000, guid: 2fc2006620f9ead49b69c3e93b728f88, type: 3}
+  chispaAzul: {fileID: 0}
+  ventanaCodigo: {fileID: 21300000, guid: 28f62b03972bec9498773b3cb52ee8b6, type: 3}
+  llaveAbre: {fileID: 21300000, guid: 4209048e99c8e874cb36da680d1a53ee, type: 3}
+  llaveCierra: {fileID: 21300000, guid: 2412c874e4c4bd546b2035b0d6912f18, type: 3}
+  nodo: {fileID: 21300000, guid: a0ad3c0ba1664074b9aa92cc1180527d, type: 3}
+  paquete: {fileID: 21300000, guid: be3af4865372d674eb54319f690bdbd1, type: 3}
+  libro: {fileID: 21300000, guid: 7d20fe574109a444e871d8c33bf2f6fc, type: 3}
+  onda: {fileID: 0}
+  escudo: {fileID: 21300000, guid: cca7a7aea0ba4ef40b53a079e6d14805, type: 3}
+  casilla: {fileID: 0}
+  casillaMarcada: {fileID: 0}
+  dos: {fileID: 21300000, guid: bc12ff039f8ee714b81216bb5859053e, type: 3}
+  chip: {fileID: 21300000, guid: a19c1ef05792b83498952a5fb40bd137, type: 3}
+  barrera: {fileID: 21300000, guid: fadd73299b9ab5f4baae121a53406bb9, type: 3}
+  iconoVida: {fileID: 21300000, guid: 7c678fa9d3e86414b9ec202c97c094c9, type: 3}
+  iconoMoneda: {fileID: 21300000, guid: 02c6f2b4f35f0f5429fdf661c682ec54, type: 3}
+  iconoReloj: {fileID: 21300000, guid: 7b624a2f28dca754c92b503e4ed293a8, type: 3}
+  iconoNivel: {fileID: 21300000, guid: b97b6d650c9b22e4fa553cbcd0d50b1f, type: 3}
+  iconoEsquiva: {fileID: 21300000, guid: 513b06f844381bf48a8efe4cc6eb6d70, type: 3}
+  iconosMejora:
+  - {fileID: 21300000, guid: c1744e08d69105c4c8bb58f03d1ed5f5, type: 3}
+  - {fileID: 21300000, guid: d6d2790ccf4f23d40b1f1c76e08b5d31, type: 3}
+  - {fileID: 21300000, guid: 88053ba39cf4c3944bc2be62704871e1, type: 3}
+  - {fileID: 21300000, guid: c1fa3c961ade42c4494540826be7787e, type: 3}
+  panel: {fileID: 21300000, guid: d467bc9301874104887cda29b2f3a81a, type: 3}
+  boton: {fileID: 21300000, guid: c792451e7a869514c8a72eae46f3ae11, type: 3}
+  botonActivo: {fileID: 21300000, guid: caf259962341ca04f8aabe7fac074f59, type: 3}
+  marco: {fileID: 21300000, guid: d47242ae0b2e8364f9ce232db29dbd3e, type: 3}

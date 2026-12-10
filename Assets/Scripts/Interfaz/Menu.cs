@@ -19,6 +19,8 @@ public class Menu : MonoBehaviour {
 		salir.onClick.AddListener(Salir);
 		if (cerrarControles != null) cerrarControles.onClick.AddListener(Controles);
 		panelControles.SetActive(false);
+		//en la versión web no hay a dónde salir: se cierra la pestaña
+		if (Application.platform == RuntimePlatform.WebGLPlayer) salir.gameObject.SetActive(false);
 		var d = Progreso.D;
 		if (record != null) record.text = "Monedas: " + d.monedas + "   ·   Intentos: " + d.partidas + "   ·   Graduaciones: " + d.graduaciones;
 		//los tres protagonistas en la plaza
@@ -34,7 +36,7 @@ public class Menu : MonoBehaviour {
 	}
 
 	void Update() {
-		if (panelControles.activeSelf && Input.GetKeyDown(KeyCode.Escape)) Controles();
+		if (panelControles.activeSelf && (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.P))) Controles();
 	}
 
 	public void Jugar() {

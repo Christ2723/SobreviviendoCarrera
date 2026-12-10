@@ -47,7 +47,12 @@ public static partial class ConstructorProyecto {
 	public static void CompilarWindows() => Compilar(BuildTarget.StandaloneWindows64, "Builds/Windows/SobreviviendoCarrera.exe");
 
 	[MenuItem("Carrera/Compilar WebGL")]
-	public static void CompilarWebGL() => Compilar(BuildTarget.WebGL, "Builds/WebGL");
+	public static void CompilarWebGL() {
+		//página propia (Assets/WebGLTemplates/Carrera): se ajusta a la ventana y guarda el progreso en el navegador
+		PlayerSettings.WebGL.template = "PROJECT:Carrera";
+		PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Disabled;
+		Compilar(BuildTarget.WebGL, "Builds/WebGL");
+	}
 
 	static void Compilar(BuildTarget destino, string ruta) {
 		var opciones = new BuildPlayerOptions {
@@ -76,6 +81,7 @@ public static partial class ConstructorProyecto {
 		PlayerSettings.SplashScreen.show = false;
 		PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Disabled;
 		PlayerSettings.WebGL.decompressionFallback = false;
+		PlayerSettings.WebGL.template = "PROJECT:Carrera";
 		var nombres = QualitySettings.names;
 		int actual = QualitySettings.GetQualityLevel();
 		for (int i = 0; i < nombres.Length; i++) {

@@ -19,7 +19,7 @@ public static partial class ConstructorProyecto {
 		"<#ffd34d>Ratón</>                Apuntar\n" +
 		"<#ffd34d>Clic izquierdo</>       Ataque principal (mantener = ráfaga)\n" +
 		"<#ffd34d>Espacio</>              Esquivar (invulnerable un instante)\n" +
-		"<#ffd34d>Esc</>                  Pausa\n\n" +
+		"<#ffd34d>Esc</> o <#ffd34d>P</>              Pausa\n\n" +
 		"<#8fd0ff>Consejos</>\n" +
 		"· Las marcas en el suelo avisan los ataques: sal antes de que se llenen.\n" +
 		"· Las puertas se cierran hasta vencer a todos los enemigos de la sala.\n" +
@@ -280,7 +280,7 @@ public static partial class ConstructorProyecto {
 		Imagen(pj.transform, "Icono monedas", bib.iconoMoneda, Color.white, new Vector2(0f, 1f), new Vector2(256f, -79f), new Vector2(22f, 22f), new Vector2(0f, 0.5f));
 		h.monedas = Texto(pj.transform, "Monedas", "0", 3, DORADO, TextAnchor.MiddleLeft, new Vector2(0f, 1f), new Vector2(284f, -79f), new Vector2(110f, 26f), new Vector2(0f, 0.5f));
 		h.monedas.ajustar = false;
-		Texto(pj.transform, "Ayuda", "Esc: pausa y controles", 2, TEXTO_SUAVE, TextAnchor.MiddleLeft, new Vector2(0f, 0f), new Vector2(10f, 14f), new Vector2(300f, 20f), new Vector2(0f, 0.5f));
+		Texto(pj.transform, "Ayuda", "Esc o P: pausa y controles", 2, TEXTO_SUAVE, TextAnchor.MiddleLeft, new Vector2(0f, 0f), new Vector2(10f, 14f), new Vector2(300f, 20f), new Vector2(0f, 0.5f));
 
 		//nivel, zona y tiempo (arriba al centro)
 		var pz = Panel(l, "Zona", new Vector2(0.5f, 1f), new Vector2(0f, -14f), new Vector2(420f, 92f), new Vector2(0.5f, 1f), 0.85f);

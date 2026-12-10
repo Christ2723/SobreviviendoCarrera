@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{{ PRODUCT_NAME }}}</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0f1714; color: #e8efe9; overflow: hidden;
+        font-family: "Segoe UI", system-ui, sans-serif; }
+      #marco { position: absolute; inset: 0 0 34px 0; display: flex; align-items: center; justify-content: center; }
+      #unity-canvas { display: block; background: #1d2b26; outline: none;
+        width: min(100vw, calc((100vh - 34px) * 16 / 9)); height: min(calc(100vh - 34px), calc(100vw * 9 / 16));
+        image-rendering: pixelated; }
+      #carga { position: absolute; inset: 0 0 34px 0; display: flex; flex-direction: column; align-items: center;
+        justify-content: center; gap: 16px; pointer-events: none; }
+      #carga h1 { margin: 0; font-size: 28px; letter-spacing: 2px; }
+      #carga h1 span { color: #f2c230; }
+      #barra { width: min(360px, 70vw); height: 14px; border: 2px solid #2fa84f; background: #18241f; }
+      #relleno { height: 100%; width: 0; background: #f2c230; transition: width .2s; }
+      #estado { font-size: 14px; color: #a9bdb2; }
+      #pie { position: absolute; left: 0; right: 0; bottom: 0; height: 34px; display: flex; align-items: center;
+        justify-content: space-between; padding: 0 12px; box-sizing: border-box; background: #16211d;
+        border-top: 2px solid #2fa84f; font-size: 13px; color: #a9bdb2; }
+      #pie b { color: #f2c230; font-weight: 600; }
+      #pantalla { background: #2fa84f; color: #fff; border: 0; padding: 5px 12px; font: inherit; cursor: pointer; }
+      #pantalla:hover { background: #3fc463; }
+      #aviso { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); max-width: 90vw; }
+      #aviso div { margin-bottom: 6px; padding: 8px 12px; background: #f2c230; color: #1a1a1a; font-size: 14px; }
+      #aviso div.error { background: #c0282d; color: #fff; }
+    </style>
+  </head>
+  <body>
+    <div id="marco"><canvas id="unity-canvas" tabindex="-1"></canvas></div>
+    <div id="carga">
+      <h1>SOBREVIVIENDO <span>A LA CARRERA</span></h1>
+      <div id="barra"><div id="relleno"></div></div>
+      <div id="estado">Cargando el recinto UTESA…</div>
+    </div>
+    <div id="aviso"></div>
+    <div id="pie">
+      <span><b>WASD</b> moverse · <b>Ratón</b> apuntar · <b>Clic</b> atacar · <b>Espacio</b> esquivar · <b>Esc</b> o <b>P</b> pausa</span>
+      <button id="pantalla">Pantalla completa</button>
+    </div>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+
+      function aviso(msg, tipo) {
+        var caja = document.querySelector("#aviso");
+        var div = document.createElement("div");
+        div.innerHTML = msg;
+        if (tipo == "error") div.className = "error";
+        caja.appendChild(div);
+        if (tipo != "error") setTimeout(function () { div.remove(); }, 6000);
+      }
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent))
+        aviso("Este juego necesita teclado y ratón: ábrelo en una computadora.", "warning");
+
+      var buildUrl = "Build";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/{{{ DATA_FILENAME }}}",
+        frameworkUrl: buildUrl + "/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_WASM
+        codeUrl: buildUrl + "/{{{ CODE_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+        symbolsUrl: buildUrl + "/{{{ SYMBOLS_FILENAME }}}",
+#endif
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+        productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+        productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+        showBanner: aviso,
+      };
+      //El progreso (monedas y mejoras) se guarda en el navegador y sigue ahí al volver a la página
+      config.autoSyncPersistentDataPath = true;
+
+      //El teclado llega al juego solo si el lienzo tiene el foco
+      canvas.addEventListener("mousedown", function () { canvas.focus(); });
+
+      var script = document.createElement("script");
+      script.src = buildUrl + "/{{{ LOADER_FILENAME }}}";
+      script.onload = function () {
+        createUnityInstance(canvas, config, function (progreso) {
+          document.querySelector("#relleno").style.width = Math.round(100 * progreso) + "%";
+          document.querySelector("#estado").textContent = "Cargando el recinto UTESA… " + Math.round(100 * progreso) + " %";
+        }).then(function (unity) {
+          document.querySelector("#carga").style.display = "none";
+          canvas.focus();
+          document.querySelector("#pantalla").onclick = function () { unity.SetFullscreen(1); };
+        }).catch(function (mensaje) {
+          aviso("No se pudo cargar el juego: " + mensaje, "error");
+        });
+      };
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>

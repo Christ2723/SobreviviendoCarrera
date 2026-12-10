@@ -64,7 +64,8 @@ public static class Entrada {
 				pausaSimulada = false;
 				return true;
 			}
-			return Input.GetKeyDown(KeyCode.Escape);
+			//P también pausa: en el navegador a pantalla completa, Esc lo usa el navegador para salir
+			return Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.P);
 		}
 	}
 }

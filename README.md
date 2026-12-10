@@ -5,6 +5,8 @@ proyecto final de la asignatura **Programación de Videojuegos**.
 
 **Alumno:** Christopher Payero Estrella · **Matrícula:** 1-21-0909
 
+**Jugar en línea:** https://christ2723.github.io/SobreviviendoCarrera/ (computadora con teclado y ratón)
+
 ![Inicio del nivel en el campus](Documentacion/capturas/05_inicio_nivel1.png)
 
 ## De qué trata
@@ -104,9 +106,13 @@ El guardado es un JSON en
 | Apuntar | Ratón |
 | Ataque principal | Clic izquierdo (mantener = ráfaga) |
 | Esquivar (invulnerable un instante) | Espacio |
-| Pausa (Continuar · Controles · Abandonar intento) | Esc |
+| Pausa (Continuar · Controles · Abandonar intento) | Esc o P (en el navegador a pantalla completa, Esc sale de la pantalla completa: usa P) |
 
 ## Cómo abrirlo y jugar
+
+**En el navegador:** https://christ2723.github.io/SobreviviendoCarrera/. El progreso (monedas y mejoras) se guarda en
+el navegador. La versión web se compila con el menú **Carrera › Compilar WebGL**, que usa la página propia
+`Assets/WebGLTemplates/Carrera` (se ajusta a la ventana y trae botón de pantalla completa).
 
 **Ejecutable de Windows:** `Builds/Windows/SobreviviendoCarrera.exe`. La carpeta `Builds` no se sube al
 repositorio; se genera con el menú **Carrera › Compilar Windows**.

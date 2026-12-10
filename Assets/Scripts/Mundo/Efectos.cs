@@ -65,13 +65,15 @@ public static class Efectos {
 		p.gravedad = 0f;
 	}
 
-	public static void Monedas(Vector2 pos, int total) {
+	//iman = 0: las monedas vuelan hacia el jugador desde cualquier distancia (botín de enemigos y jefes);
+	//iman > 0: esperan en el suelo hasta que el jugador se acerque a esa distancia (premio de la cafetería)
+	public static void Monedas(Vector2 pos, int total, float iman = 0f) {
 		int piezas = Mathf.Clamp(total, 1, 12);
 		int resto = total;
 		for (int i = 0; i < piezas; i++) {
 			int valor = i == piezas - 1 ? resto : Mathf.Max(1, total / piezas);
 			resto -= valor;
-			Recogible.Crear(Recogible.Tipo.Moneda, pos, valor);
+			Recogible.Crear(Recogible.Tipo.Moneda, pos, valor).iman = iman;
 		}
 	}
 }
@@ -112,11 +114,12 @@ public class Flotante : MonoBehaviour {
 	}
 }
 
-//Monedas y café que el jugador recoge al pasar cerca (las monedas vuelan hacia él)
+//Monedas y café que el jugador recoge al pasar cerca (las monedas vuelan hacia él según su imán)
 public class Recogible : MonoBehaviour {
 	public enum Tipo { Moneda, Cafe }
 	public Tipo tipo;
 	public int valor;
+	public float iman;
 	Vector2 pos, vel;
 	float t, altura;
 	SpriteRenderer sr;
@@ -145,8 +148,8 @@ public class Recogible : MonoBehaviour {
 		t += dt;
 		var j = Jugador.I;
 		if (tipo == Tipo.Moneda) {
-			if (t > 0.4f && j != null && !j.Muerto) {
-				var d = j.pos - pos;
+			var d = j != null ? j.pos - pos : Vector2.zero;
+			if (t > 0.4f && j != null && !j.Muerto && (iman <= 0f || d.magnitude < iman)) {
 				vel = Vector2.MoveTowards(vel, d.normalized * 13f, 40f * dt);
 				if (d.magnitude < 0.45f) { Recoger(); return; }
 			} else vel *= Mathf.Exp(-3f * dt);
@@ -158,7 +161,7 @@ public class Recogible : MonoBehaviour {
 			altura = Mathf.Abs(Mathf.Sin(t * 9f)) * Mathf.Max(0f, 0.4f - t);
 			var b = Biblioteca.I;
 			sr.sprite = b.moneda[Mathf.FloorToInt(t * 10f) % b.moneda.Length];
-			if (t > 25f) Destroy(gameObject);
+			if (t > 25f && iman <= 0f) Destroy(gameObject);
 		} else {
 			altura = 0.1f + Mathf.Sin(t * 3f) * 0.08f;
 			if (j != null && !j.Muerto && (j.pos - pos).magnitude < 0.7f) { Recoger(); return; }

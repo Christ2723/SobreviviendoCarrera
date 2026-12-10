@@ -60,11 +60,11 @@ public class Nivel : MonoBehaviour {
 		foreach (var d in mapa.salas) salas.Add(new Sala(d, this));
 		Flujo = new int[mapa.ancho, mapa.alto];
 
-		//café en la cafetería
+		//café y monedas en la cafetería: las monedas esperan ahí hasta que el jugador llegue
 		foreach (var s in mapa.salas)
 			if (s.tipo == TipoSala.Descanso && s.especial.x >= 0) {
 				Recogible.Crear(Recogible.Tipo.Cafe, Mapa.CentroDe(s.especial), 0);
-				Efectos.Monedas(Mapa.CentroDe(s.especial) + Vector2.up, 10 + 5 * Partida.nivel);
+				Efectos.Monedas(Mapa.CentroDe(s.especial) + Vector2.up, 10 + 5 * Partida.nivel, 3f);
 			}
 
 		var j = Jugador.Crear(Partida.personaje, Mapa.CentroDe(mapa.inicio), Partida.vida);

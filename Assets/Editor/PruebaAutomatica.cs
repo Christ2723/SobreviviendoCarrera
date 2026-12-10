@@ -528,14 +528,17 @@ public static class PruebaAutomatica {
 		yield return 1f;
 		Revisar(!nivel.Pausado && Partida.tiempo > t0 + 0.5f, "Al continuar el tiempo vuelve a correr (" + HUD.Formato(Partida.tiempo) + ")");
 
+		//quieto en la entrada unos segundos: las monedas de la cafetería no deben llegar solas
+		int ganadas0 = Partida.monedasGanadas;
+		Revisar(ganadas0 == 0, "Las monedas de la cafetería esperan en la cafetería: no vuelan solas hacia el jugador (" + ganadas0 + " recogidas en la entrada)");
 		int monedas0 = Progreso.Monedas;
 		Partida.GanarMonedas(7);
 		jug.Danar(99999f, jug.pos + Vector2.right);
 		foreach (var w in CargarEscena(Escenas.FINAL, 12f)) yield return w;
 		final = Object.FindAnyObjectByType<Final>();
 		foreach (var w in Hasta(() => final != null && final.listo, 8f)) yield return w;
-		Revisar(final != null && !Partida.victoria && final.resumen.text.Contains("Stanley") && final.resumen.text.Contains("Monedas ganadas: <#ffd34d>7"),
-			"Al morir se muestra el resumen de la derrota (Stanley, jefes 0 de 5, 7 monedas ganadas)");
+		Revisar(final != null && !Partida.victoria && final.resumen.text.Contains("Stanley") && final.resumen.text.Contains("Monedas ganadas: <#ffd34d>" + (ganadas0 + 7) + "<"),
+			"Al morir se muestra el resumen de la derrota (Stanley, jefes 0 de 5, " + (ganadas0 + 7) + " monedas ganadas)");
 		Revisar(Progreso.Monedas == monedas0 + 7, "Las monedas se conservan tras la derrota (" + monedas0 + " → " + Progreso.Monedas + ")");
 		Foto("14_derrota");
 		Pulsar(final.otraVez);

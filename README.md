@@ -163,7 +163,7 @@ el progreso real.
 
 ## Qué se probó
 
-La **prueba automática** juega el juego dentro de Unity simulando teclado y ratón. Pasan **97 de 97**
+La **prueba automática** juega el juego dentro de Unity simulando teclado y ratón. Pasan **98 de 98**
 comprobaciones, más **4 de 4** de persistencia:
 
 - **Menú:** Jugar, Controles y Salir. La sala de mejoras muestra precio, nivel y efecto. Comprar sube el nivel,
@@ -172,6 +172,7 @@ comprobaciones, más **4 de 4** de persistencia:
   mejoras aplicadas.
 - **Controles:** W/D mueven en la dirección correcta de la pantalla, el disparo va hacia el ratón y la esquiva funciona.
 - **Combate:** una sala de combate real cierra sus puertas, se completa, las vuelve a abrir y suelta monedas.
+  Las monedas de la cafetería esperan allí: no vuelan solas hacia el jugador desde la entrada.
 - **Cada jefe desbloquea el siguiente nivel:**
   - La salida está cerrada antes de vencer al jefe.
   - Cada jefe usa todas sus habilidades y su especial.
@@ -199,5 +200,7 @@ comprobaciones, más **4 de 4** de persistencia:
   necesitar ajustes después de jugarlo.
 - **Estudiantes y Profesor del Proyecto Integrador.** No vienen en las hojas de referencia; Stanley, Christopher,
   Raidimil y el presidente del jurado se diseñaron a partir de la descripción de texto.
-- El ejecutable se compiló y se probó en este equipo con Windows 11. No se probó en otros equipos ni en WebGL;
-  existe el menú **Carrera › Compilar WebGL**, pero no se ejecutó.
+- El ejecutable se compiló y se probó en este equipo con Windows 11, no en otros equipos.
+- **Versión web:** se comprobó que la página de GitHub Pages descarga el juego y llega al menú sin errores en
+  Microsoft Edge. No se jugó un intento completo en el navegador ni se probó en Chrome, Firefox o Safari, ni en
+  computadoras con menos memoria.

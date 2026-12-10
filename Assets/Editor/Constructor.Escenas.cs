@@ -134,9 +134,9 @@ public static partial class ConstructorProyecto {
 	static GameObject PanelControles(Transform lienzo, out Button cerrar) {
 		var fondo = Imagen(lienzo, "Panel controles", bib.blanco, new Color(0f, 0f, 0f, 0.6f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(4000f, 4000f));
 		fondo.raycastTarget = true;
-		var p = Panel(fondo.transform, "Marco", new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(860f, 470f));
+		var p = Panel(fondo.transform, "Marco", new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(860f, 540f));
 		Texto(p.transform, "Titulo", "CONTROLES", 4, DORADO, TextAnchor.MiddleCenter, new Vector2(0.5f, 1f), new Vector2(0f, -40f), new Vector2(800f, 50f));
-		var t = Texto(p.transform, "Texto", TEXTO_CONTROLES, 2, Color.white, TextAnchor.UpperLeft, new Vector2(0.5f, 1f), new Vector2(0f, -80f), new Vector2(760f, 320f), new Vector2(0.5f, 1f));
+		var t = Texto(p.transform, "Texto", TEXTO_CONTROLES, 2, Color.white, TextAnchor.UpperLeft, new Vector2(0.5f, 1f), new Vector2(0f, -96f), new Vector2(760f, 340f), new Vector2(0.5f, 1f));
 		t.interlineado = 4;
 		cerrar = Boton(p.transform, "Cerrar", "Cerrar", GRIS_BOTON, new Vector2(0.5f, 0f), new Vector2(0f, 42f), new Vector2(200f, 50f));
 		return fondo.gameObject;
